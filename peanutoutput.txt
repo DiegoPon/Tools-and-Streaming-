@@ -1,0 +1,20 @@
+C:\Users\Diego\Documents\GitHub\langchain_project\assign1>node index.js
+Both chunky and creamy peanut butter have their own strengths, so which one is “better” really depends on what you’re looking for in a spread and how you plan to use it. Here’s a side‑by‑side look at the main differences:
+
+| Aspect | **Chunky Peanut Butter** | **Creamy Peanut Butter** |
+|--------|--------------------------|--------------------------|
+| **Texture** | Includes pieces of peanuts (or sometimes a few crunchy bits) for a more rustic, “homestyle” mouthfeel. | Smooth, uniform texture that’s easy to spread and stir. |
+| **Flavor** | Tends to taste a bit more “peanut‑forward” because the larger pieces retain more of the natural nutty flavor. | Slightly smoother and can feel a touch sweeter (some brands add a tiny bit of oil or sugar to help achieve the consistency). |
+| **Nutrient Profile** | Almost identical to creamy—protein, healthy fats, vitamins (E, B‑complex), minerals (magnesium, potassium, phosphorus). The chunks are just peanuts, so the nutrition is essentially the same (though some brands add a little extra oil to improve spreadability). | Same basics as chunky. If a brand includes added sugar or hydrogenated oils, the calorie and sugar content may be slightly higher. |
+| **Best Uses** | • Toast, sandwiches, or wraps where you want a little extra texture.<br>• Baking recipes where the chunks hold their shape (e.g., oatmeal cookies, brownies).<br>• Jerky or trail‑mix style snacks. | • Smooth spreads for kids or people who prefer a uniform texture.<br>• Quick‑mix recipes like smoothies, sauces, and marinades.<br>• Thinly spreading on crackers or rice cakes. |
+| **Shelf Life & Stability** | The larger pieces can trap a bit more air, but overall shelf life is similar to creamy. | Often stays slightly more stable because the finer particles pack together tightly. |
+| **Price & Availability** | Usually a bit cheaper (since less processing is needed) and widely available in most grocery stores. | Slightly pricier in some premium brands, but still a staple in almost every pantry. |
+
+### Quick Takeaways
+- **If you love a little crunch** and want the flavor to feel “more peanut” than “smooth spread,” go for **chunky**.
+- **If you prefer a silky, easy‑to-spread consistency** (especially for kids or for recipes where a uniform texture matters), **creamy** is the way to go.
+- **Nutrition-wise**, you’re basically getting the same nutrients from either—provided you choose a brand with **no added sugars, hydrogenated oils, or excessive salt**. Look for 100% peanuts (or “minimal ingredients”) regardless of texture.
+- **For baking**, chunky can add a nice texture burst, while creamy mixes in seamlessly for a smoother result.
+
+### My Personal Tip
+If you’re indecisive, keep **both** on hand! Use creamy for quick spreads and sauces, and swap in chunky for sandwiches, baking, or any dish where a little extra bite is welcome. You’ll get the best of both worlds without ever having to choose.
